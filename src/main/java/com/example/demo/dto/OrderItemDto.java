@@ -1,0 +1,14 @@
+package com.example.demo.dto;
+
+import java.math.BigDecimal;
+
+import lombok.Data;
+
+@Data
+public class OrderItemDto {
+
+    private Long itemId;
+    private String itemName;
+    private Integer quantity;
+    private BigDecimal price;
+}

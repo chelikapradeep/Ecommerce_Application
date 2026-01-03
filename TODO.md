@@ -1,0 +1,3 @@
+- [x] Fix ItemSpecs.java categoryIdEquals method to use cb.equal instead of .in for single value
+- [x] Fix Category.java hashCode issue by excluding children from @EqualsAndHashCode to prevent lazy initialization error
+- [x] Run tests to verify the fixes and check for any remaining errors
